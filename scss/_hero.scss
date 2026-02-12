@@ -1,0 +1,92 @@
+.hero-section{
+    padding: 109px 0;
+}
+.hero{
+    @include Display($items:center, $space:space-between, $gap:0px);
+}
+.hero__title{
+    @include TextStyle($FW:600, $FS:52px, $LH:125%, $CLR:$color-text, $MB:40px);
+}
+.hero__text{
+    @include TextStyle($FW:400, $FS:16px, $LH:150%, $CLR:$color-gray, $MB:40px);
+    width: 525px;
+}
+.hero__btn{
+    @include TextStyle($FW:600, $FS:16px, $LH:150%, $CLR:$color-text, $MB:10px);
+    &{
+        border-bottom: 3px solid $color-yellow;
+        margin-top: 10px;
+        width: 104px;
+    }
+}  
+.hero__img2{
+    display: none;
+}
+@media (max-width:1206px){
+    .hero{
+        display: block;
+    }
+    .hero__title{
+        @include TextStyle($FW:600, $FS:44px, $LH:125%, $CLR:$color-text, $MB:49px);
+        padding: 0 0 49px;
+        width: 690px;
+        margin: 0 auto;
+    }
+    .hero__text{
+        @include TextStyle($FW:400, $FS:16px, $LH:150%, $CLR:$color-text, $MB:44px);
+        margin: 0 auto;
+        padding: 0 0 44px;
+        width: 690px;
+    }
+
+    .hero__btn{
+        @include TextStyle($FW:600, $FS:16px, $LH:150%, $CLR:$color-text, $MB:10px);
+        &{
+            border-bottom: 3px solid $color-yellow;
+            margin-top: 10px;
+            width: 99px;
+        }
+    } 
+
+    .hero__btn{
+        padding: 0 331px 73px 332px; 
+    }
+
+    .hero__img2{
+        display: flex;
+        margin: 0 auto;
+    }
+
+    .hero__img{
+        display: none;
+    }
+}
+@media (max-width:565px){
+    .hero__title{
+        @include TextStyle($FW:600, $FS:28px, $LH:125%, $CLR:$color-text, $MB:32px);
+        width: 344px;
+    }
+    .hero__text{
+    @include TextStyle($FW:400, $FS:15px, $LH:150%, $CLR:$color-gray, $MB:32px);
+        width: 344px;
+    }
+    .hero__btn{
+    @include TextStyle($FW:600, $FS:15px, $LH:150%, $CLR:$color-text, $MB:11px);
+        &{
+            border-bottom: 3px solid $color-yellow;
+            margin-top: 10px;
+            width: 99px;
+        }
+    }
+
+    .hero__img2{
+        display: none;
+    }
+
+    .hero__img{
+        display: flex;
+        width: 345px;
+        height: 253px;
+        padding: 40px 15px 0;
+    }
+}

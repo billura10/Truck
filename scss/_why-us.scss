@@ -1,0 +1,34 @@
+.why-us-list{
+    @include Display($items:center, $space:space-between, $gap:0px);
+    flex-wrap: wrap;
+}
+.why-us-item{
+    width: 447px;
+    @include Display($items:center, $space:space-between, $gap:40px);
+    margin-bottom: 64px;
+}
+.why-us-title{
+    @include TextStyle($FW:600, $FS:20px, $LH:135%, $CLR:$color-text, $MB:16px);
+}
+.why-us-text{
+    @include TextStyle($FW:400, $FS:16px, $LH:150%, $CLR:$color-text, $MB:40px);
+}
+@media (max-width:1206px){
+    .why-us-list{
+        display: block;
+    }
+
+    .why-us-item{
+        margin-left: 115px;
+
+        img{
+            margin-right: 49px;
+        }
+    }
+}
+@media (max-width:565px){
+    .why-us-section{
+        display: none;
+    }
+}
+

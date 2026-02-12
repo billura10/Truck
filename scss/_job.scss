@@ -1,0 +1,133 @@
+.job__title{
+    margin-top: 120px;
+    @include TextStyle($FW:600, $FS:48px, $LH:125%, $CLR:$color-text, $MB:32px);
+}
+.job__text{
+    @include TextStyle($FW:400, $FS:16px, $LH:150%, $CLR:$color-text, $MB:56px);
+    width: 667px;
+    text-align: start;
+}
+.job__list{
+    @include Display($items:center, $space:space-between, $gap:30px);
+}
+.job__item{
+    width: 393px;
+    height: 439px;
+    box-shadow: 0px 4px 15px 0px #0000001F;
+    margin-bottom: 80px;
+    border-radius: 10px;
+}
+.job__item3{
+    width: 393px;
+    height: 439px;
+    box-shadow: 0px 4px 15px 0px #0000001F;
+    margin-bottom: 80px;
+    border-radius: 10px;
+}
+.job__item2{
+    width: 393px;
+    height: 439px;
+    box-shadow: 0px 4px 15px 0px #0000001F;
+    margin-bottom: 80px;
+    border-radius: 10px;
+}
+.job__item-title{
+    @include TextStyle($FW:600, $FS:20px, $LH:135%, $CLR:$color-text, $MB:16px); 
+    margin-left: 32px;
+}
+.job__item-text{
+    @include TextStyle($FW:400, $FS:16px, $LH:150%, $CLR:$color-text, $MB:32px);
+    width: 291px;
+    margin-left: 32px;
+}
+.job__cost{
+    @include TextStyle($FW:600, $FS:16px, $LH:135%, $CLR:$color-text, $MB:0px);
+    margin-left: 32px;
+    &{
+        border-bottom: 3px solid #FFCE50;
+        margin-top: 10px;
+        width: 86px;
+    }
+}
+.media__img{
+    display: none;
+}
+@media (max-width:1206px){
+    .job__title{
+        margin-top: 69px;
+        @include TextStyle($FW:600, $FS:44px, $LH:125%, $CLR:$color-text, $MB:32px);
+        margin-left: 39px;
+    }
+
+    .job__text{
+        @include TextStyle($FW:400, $FS:16px, $LH:150%, $CLR:$color-text, $MB:40px);
+        width: 667px;
+        margin-left: 39px;
+    }
+
+    .job__list{
+        display: block;
+    }
+
+    .job__item{
+        width: 690px;
+        height: 422px;
+        margin-left: 39px;
+        .job__img{
+            display: none;
+        }
+        .media__img{
+            display: flex;
+       }
+    }
+
+    .job__item2{
+        width: 690px;
+        height: 422px;
+        margin-left: 39px;
+        .job__img{
+            display: none;
+        }
+        .media__img{
+            display: flex;
+       }
+    }
+
+    .job__item3{
+        display: none;
+    }
+}
+@media (max-width:565px){
+    .job__title{
+        margin-top: 120px;
+        @include TextStyle($FW:600, $FS:28px, $LH:125%, $CLR:$color-text, $MB:24px);
+    }
+
+    .job__text{
+        @include TextStyle($FW:400, $FS:15px, $LH:150%, $CLR:$color-text, $MB:32px);
+        width: 344px;
+        text-align: start;
+    }
+
+    .job__item{
+        width: 345px;
+        height: 396px;
+        box-shadow: 0px 4px 15px 0px #0000001F;
+        margin-bottom: 80px;
+        border-radius: 10px;
+
+        .media__img{
+            display: none;
+        }
+
+        .job__img{
+            display: flex;
+            width: 345px;
+            height: 222px;
+        }
+    }   
+
+    .job__item2{
+        display: none;
+    }
+}

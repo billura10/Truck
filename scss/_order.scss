@@ -1,0 +1,75 @@
+.order{
+    box-shadow: 0px 4px 20px 0px #00000026;
+    margin-bottom: 67px;
+    border-radius: 20px;
+}
+.order__list{
+    @include Display($items:center, $space:space-between, $gap:0px);
+}
+.order__item{
+    margin-left: 80px;
+    margin-right: 80px;
+    width: 228px;
+    padding: 40px 0  56px;
+}
+.order__title{
+    @include TextStyle($FW:600, $FS:20px, $LH:135%, $CLR:$color-text, $MB:16px);
+}
+.order__text{
+    @include TextStyle($FW:400, $FS:16px, $LH:150%, $CLR:$color-text, $MB:0px);
+}
+@media (max-width:1206px){
+    .order{
+        box-shadow: none;
+    }
+    .order__list{
+        display: block;
+    }
+
+    .order__item{
+        width: 690px;
+        box-shadow: 0px 4px 15px 0px #0000001F;
+        border-radius: 20px;
+        @include Display($items:center, $space:space-between, $gap:16px);
+        margin-top: 16px;
+    }
+
+    .order__title{
+        @include TextStyle($FW:600, $FS:20px, $LH:135%, $CLR:$color-text, $MB:20px);
+    }
+
+    .order__text{
+        @include TextStyle($FW:400, $FS:16px, $LH:150%, $CLR:$color-text, $MB:0px);
+    }
+    
+    .order__icon{
+        margin-left: 32px;
+    }
+}
+@media (max-width:565px){
+    .order{
+        box-shadow: 0px 4px 20px 0px #00000026;
+        border-radius: 20px;
+        margin-left: 15px;
+        margin-right: 15px;
+    }
+
+    .order__item{
+        width: 286px;
+        box-shadow: none;
+        display: block;
+    }
+
+    .order__title{
+        @include TextStyle($FW:600, $FS:18px, $LH:135%, $CLR:$color-text, $MB:12px);
+    }
+
+    .order__text{
+        @include TextStyle($FW:400, $FS:15px, $LH:150%, $CLR:$color-text, $MB:0px);
+    }
+    
+    .order__icon{
+        justify-content: start;
+        align-items: start;
+    }
+}

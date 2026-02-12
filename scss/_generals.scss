@@ -1,0 +1,20 @@
+*{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+h1,h2,h3,h4,h5,h6{
+    font-family: "Exo 2", sans-serif;
+}
+
+strong, p {
+    font-family: "PT Sans", sans-serif;
+}
+
+.containers{
+    max-width: 1250px;
+    margin: 0 auto;
+}
